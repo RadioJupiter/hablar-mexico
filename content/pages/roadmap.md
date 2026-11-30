@@ -14,9 +14,9 @@ Three situations that were still open after the first twelve units now have thei
 
 ## Intermediate
 
-Intermediate work stays in conversation, but the stories get longer and the choices get finer. The first three units are on the site. Unit 16 goes deeper into the two pasts: habits, one day, and what was already going on when something happened. Unit 17 is travel: a room, a bus or plane ticket, and a delay. Unit 18 is the first conversational use of the subjunctive, for wants, hopes, and reactions, not as a chart.
+The intermediate stage is Units 16–24, and it is complete. It stays in conversation, but the stories get longer and the choices get finer. Units 16–18 are a longer look at the two pasts, travel, and the first conversational use of the subjunctive, for wants, hopes, and reactions, not as a chart. Units 19–24 finish the stage: more formal talk at work; doubt with *no creo que* and *a lo mejor*; the present perfect, used the way it is used in Mexico, including *hayas llegado*; giving an opinion and disagreeing cleanly; phone and video calls with a clinic or a company; and the softer side of everyday talk, including jokes and a recognition-only note on albures.
 
-Later intermediate work will add more formal talk at work, and will keep widening the situations you can handle. Those later units are not written yet.
+When you can say the later intermediate role-plays out loud without reading them, you are ready for advanced work. That stage is not written yet.
 
 ## Advanced
 

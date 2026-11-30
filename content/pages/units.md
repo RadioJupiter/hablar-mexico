@@ -31,6 +31,12 @@ Work through the units in order. Do not skip ahead until you can say the earlier
 <a href="units/u16.html"><strong>Unit 16 · The two pasts in more depth</strong><span>What you used to do, what happened once, and what was already going on.</span></a>
 <a href="units/u17.html"><strong>Unit 17 · Travel: rooms, tickets, and delays</strong><span>Checking in, buying a boleto, and asking about a delay.</span></a>
 <a href="units/u18.html"><strong>Unit 18 · Wants, hopes, and reactions</strong><span>The first conversational uses of the subjunctive.</span></a>
+<a href="units/u19.html"><strong>Unit 19 · More formal talk at work</strong><span>Reporting a task, agreeing on a deadline, and leaving politely.</span></a>
+<a href="units/u20.html"><strong>Unit 20 · When you don't think so</strong><span>No creo que, dudo que, and a maybe that keeps the ordinary present.</span></a>
+<a href="units/u21.html"><strong>Unit 21 · What you have done</strong><span>Life experience, the Mexican preterite for recent events, and hayas llegado.</span></a>
+<a href="units/u22.html"><strong>Unit 22 · Giving an opinion</strong><span>Agreeing, agreeing in part, and disagreeing without a fight.</span></a>
+<a href="units/u23.html"><strong>Unit 23 · Calling a service, or joining a video call</strong><span>A formal phone call, and repairs when the picture freezes.</span></a>
+<a href="units/u24.html"><strong>Unit 24 · Soft nos, jokes, and what not to say</strong><span>Indirect declines, marking a joke, and stepping out of albures.</span></a>
 </div>
 
 Each unit links to its answer key and to a one-page [review sheet](printables/index.html). The rest of the path is on the [Roadmap](roadmap.html).

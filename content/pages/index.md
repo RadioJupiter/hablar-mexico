@@ -2,7 +2,7 @@
 
 A course in spoken Mexican Spanish, built for real conversation: the things you say at a taquería, in a market, on the street, and in someone's home. It is written for an adult who already reads English. You study by listening, repeating, and speaking, not by translating made-up sentences.
 
-The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–18 begin the intermediate stage: a longer past-tense story, travel, and the first uses of the subjunctive in wants, hopes, and reactions.
+The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–24 are the intermediate stage: longer past-tense stories, travel, wants and hopes, formal talk at work, doubt, the present perfect, opinions, service calls, and the softer side of everyday conversation.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Hola, tú and usted, ¿qué onda?, and ¿mande?</span></a>
@@ -33,6 +33,12 @@ The beginner arc is Units 1–12. Units 13–15 finish three situations the road
 <a href="units/u16.html"><strong>Unit 16 · The two pasts in more depth</strong><span>Habits, one day, and what was going on when something happened.</span></a>
 <a href="units/u17.html"><strong>Unit 17 · Travel: rooms, tickets, and delays</strong><span>A cuarto, a boleto, and a camión that is running late.</span></a>
 <a href="units/u18.html"><strong>Unit 18 · Wants, hopes, and reactions</strong><span>Quiero que vengas, espero que estés bien, and ojalá que no llueva.</span></a>
+<a href="units/u19.html"><strong>Unit 19 · More formal talk at work</strong><span>Le comento que, a deadline, and con permiso.</span></a>
+<a href="units/u20.html"><strong>Unit 20 · When you don't think so</strong><span>No creo que venga, dudo que, and a lo mejor llega.</span></a>
+<a href="units/u21.html"><strong>Unit 21 · What you have done</strong><span>Has ido, ya comí, and qué bien que hayas llegado.</span></a>
+<a href="units/u22.html"><strong>Unit 22 · Giving an opinion</strong><span>Me parece que, estoy de acuerdo, and yo lo veo diferente.</span></a>
+<a href="units/u23.html"><strong>Unit 23 · Calling a service, or joining a video call</strong><span>Le llamo para confirmar, no cuelgue, and a videollamada.</span></a>
+<a href="units/u24.html"><strong>Unit 24 · Soft nos, jokes, and what not to say</strong><span>A softened no, de relajo, and albures recognized only.</span></a>
 </div>
 
 ## How to use a unit
