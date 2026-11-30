@@ -2,7 +2,7 @@
 
 A course in spoken Mexican Spanish, built for real conversation: the things you say at a taquería, in a market, on the street, and in someone's home. It is written for an adult who already reads English. You study by listening, repeating, and speaking, not by translating made-up sentences.
 
-The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–24 are the intermediate stage. Units 25–30 begin the advanced stage: feelings with more nuance, the difference between friends and a careful setting, talking about the news, a longer argument, variation within Mexico, and tone.
+The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–24 are the intermediate stage. Units 25–36 are the advanced stage: feelings, register, news, a longer argument, variation within Mexico, tone, negotiating, a story told with humor, hypotheticals, formal meetings, apologies, and reading a room.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Hola, tú and usted, ¿qué onda?, and ¿mande?</span></a>
@@ -50,6 +50,12 @@ The beginner arc is Units 1–12. Units 13–15 finish three situations the road
 <a href="units/u28.html"><strong>Unit 28 · A longer argument</strong><span>Te entiendo, pero…, aunque, and no es que no quiera.</span></a>
 <a href="units/u29.html"><strong>Unit 29 · Variation within Mexico</strong><span>Troca in the north, lonche, and guajolote, all labeled.</span></a>
 <a href="units/u30.html"><strong>Unit 30 · Tone, irony, and telling it with feeling</strong><span>The same story, told two ways.</span></a>
+<a href="units/u31.html"><strong>Unit 31 · Negotiating and persuading</strong><span>¿Me lo puede dejar en…?, quedamos en…, and a softer yes.</span></a>
+<a href="units/u32.html"><strong>Unit 32 · Telling a story with humor</strong><span>Fíjate que…, ¡no manches! with friends only, and a clean close.</span></a>
+<a href="units/u33.html"><strong>Unit 33 · If I had…: si tuviera and the conditional</strong><span>Si tuviera tiempo, iría, and si yo fuera tú.</span></a>
+<a href="units/u34.html"><strong>Unit 34 · Formal presentations and meetings</strong><span>El punto principal, les propongo que, and ¿alguna pregunta?</span></a>
+<a href="units/u35.html"><strong>Unit 35 · Conflict and apologies</strong><span>Fue un malentendido, disculpe, and ya quedó.</span></a>
+<a href="units/u36.html"><strong>Unit 36 · Reading a room</strong><span>No quiero interrumpir, se hizo un silencio, and changing course.</span></a>
 </div>
 
 ## How to use a unit

@@ -48,6 +48,12 @@ Work through the units in order. Do not skip ahead until you can say the earlier
 <a href="units/u28.html"><strong>Unit 28 · A longer argument</strong><span>Conceding a point, adding a reason, and landing a decision.</span></a>
 <a href="units/u29.html"><strong>Unit 29 · Variation within Mexico</strong><span>Regional words, labeled and sourced, and how to ask.</span></a>
 <a href="units/u30.html"><strong>Unit 30 · Tone, irony, and telling it with feeling</strong><span>A mishap told to a friend, then told carefully.</span></a>
+<a href="units/u31.html"><strong>Unit 31 · Negotiating and persuading</strong><span>Landing on a number or a day without a hard push.</span></a>
+<a href="units/u32.html"><strong>Unit 32 · Telling a story with humor</strong><span>A mishap told lightly; informal surprise, friends only.</span></a>
+<a href="units/u33.html"><strong>Unit 33 · If I had…: si tuviera and the conditional</strong><span>Imagined conditions, and advice with si yo fuera tú.</span></a>
+<a href="units/u34.html"><strong>Unit 34 · Formal presentations and meetings</strong><span>A short update, a question, and a clean close.</span></a>
+<a href="units/u35.html"><strong>Unit 35 · Conflict and apologies</strong><span>Clearing something up, admitting a fault, and settling it.</span></a>
+<a href="units/u36.html"><strong>Unit 36 · Reading a room</strong><span>Entering, noticing a shift, and stepping back.</span></a>
 </div>
 
 Each unit links to its answer key and to a one-page [review sheet](printables/index.html). The rest of the path is on the [Roadmap](roadmap.html).

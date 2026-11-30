@@ -20,9 +20,11 @@ When you can say the later intermediate role-plays out loud without reading them
 
 ## Advanced
 
-Advanced work is for when a short story is easy and you want nuance. The first six units are on the site. Unit 25 is feelings with more nuance: anger, worry, a hunch, and *ni modo*. Unit 26 is the difference between how you speak with friends and how you speak in a careful setting, including informal praise such as *está padre*, labeled informal. Unit 27 is talking about the news without turning a rumor into a fact. Unit 28 is a longer argument: conceding a point, adding a reason, and landing a decision. Unit 29 is variation within Mexico, labeled and sourced, rather than treated as one national slang list. Unit 30 is tone: the same story, told to a friend and then told carefully, with irony only if the tone is clear.
+The advanced stage is Units 25–36, and it is complete. It is for when a short story is easy and you want nuance. Units 25–30 are feelings with more nuance; the difference between friends and a careful setting, including informal praise such as *está padre*; talking about the news without turning a rumor into a fact; a longer argument; variation within Mexico, labeled and sourced, rather than treated as one national slang list; and tone: the same story, told two ways.
 
-Later advanced work may still widen these situations. The expert stage is not written yet.
+Units 31–36 finish the stage: negotiating and persuading; telling a story with humor, including the informal surprise *¡no manches!*, practiced lightly and labeled friends-only; imagined conditions with *si tuviera* and the conditional; formal presentations and meetings; conflict and apologies; and reading a room in a group conversation.
+
+When you can say the later advanced role-plays out loud without reading them, you are ready for expert work. That stage is not written yet.
 
 ## Expert
 

@@ -25,10 +25,12 @@ Expressions taught as Mexican usage were checked against the sources below. If a
 - Asociación de Academias de la Lengua Española, [*Diccionario de americanismos*](https://www.asale.org/damer/) (DAMER), entry *padre* (Mexico: nice, good, splendid, and also “very well”). Entry *troca* (northern Mexico, also the southwestern United States and Nicaragua: a cargo truck, from English *truck*). Entry *lonche* (Mexico, among other countries: a light midday meal, from English *lunch*).
 - Real Academia Española, [*Diccionario de la lengua española*](https://dle.rae.es/lonche), entry *lonche*: a light midday meal, marked for Mexico and several other countries. Entry [*guajolote*](https://dle.rae.es/guajolote): a turkey, marked for Mexico, El Salvador, and Honduras, from Nahuatl *huexolotl*; a second, insulting sense marked Mexico is not taught in this course.
 
+- El Colegio de México, [*Diccionario del español de México*](https://dem.colmex.mx/) (DEM), entry *mancharse*: *¡No manches!* is recorded as a popular interjection of astonishment or surprise, as in *Ya casi cumplimos treinta, ¡no manches!* This course practices it lightly, labeled informal and friends-only, and does not teach stronger or vulgar surprise words.
+
 ## Other notes used with care
 
 - Academia Mexicana de la Lengua, consultation on *¿qué onda?*, and Concepción Company's remarks on *¿mande?* as Mexican courtesy (discussed in AML and in reporting that quotes her). These are background, not the sole warrant for teaching the phrases.
-- Prices, street names, taco orders, phone numbers, job titles, weekend outings, appointment times, hotel rooms, ticket prices, bus or flight times, childhood or travel stories, office deadlines, reports, meeting times, clinic or company names, patient or account names, road closures, and news figures in the units are invented practice material. They are not current market prices, real businesses, real numbers, real appointments, real travel schedules, real office records, or official news.
+- Prices, street names, taco orders, phone numbers, job titles, weekend outings, appointment times, hotel rooms, ticket prices, bus or flight times, childhood or travel stories, office deadlines, reports, meeting times, clinic or company names, patient or account names, road closures, news figures, repair prices, delivery dates, and meeting agendas in the units are invented practice material. They are not current market prices, real businesses, real numbers, real appointments, real travel schedules, real office records, or official news.
 
 ## Method
 
