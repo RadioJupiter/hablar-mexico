@@ -2,7 +2,7 @@
 
 A course in spoken Mexican Spanish, built for real conversation: the things you say at a taquería, in a market, on the street, and in someone's home. It is written for an adult who already reads English. You study by listening, repeating, and speaking, not by translating made-up sentences.
 
-This first stretch is the beginner start: nine units. Work through them in order. Each one is a situation you will actually meet in Mexico.
+The beginner arc is complete: twelve units, in order. Each one is a situation you will actually meet in Mexico. After Unit 12 you can tell a short story about what you did.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Hola, tú and usted, ¿qué onda?, and ¿mande?</span></a>
@@ -14,6 +14,9 @@ This first stretch is the beginner start: nine units. Work through them in order
 <a href="units/u07.html"><strong>Unit 7 · The corner store and the pharmacy</strong><span>Counters, cards and cash, and something for a headache.</span></a>
 <a href="units/u08.html"><strong>Unit 8 · Likes, plans, and the weather</strong><span>Gustar, weekend plans, and ¡qué calor!</span></a>
 <a href="units/u09.html"><strong>Unit 9 · When something goes wrong</strong><span>No entiendo, getting help, and me duele.</span></a>
+<a href="units/u10.html"><strong>Unit 10 · Phone and WhatsApp</strong><span>¿Bueno?, te llamo, and sending a location.</span></a>
+<a href="units/u11.html"><strong>Unit 11 · Work and small talk at work</strong><span>What you do, ¿ya comiste?, and a word with the boss.</span></a>
+<a href="units/u12.html"><strong>Unit 12 · Telling a story in the past</strong><span>What you did, what it was like, and luego luego.</span></a>
 </div>
 
 ## How to use a unit
@@ -27,4 +30,4 @@ This first stretch is the beginner start: nine units. Work through them in order
 
 There are no points, streaks, or rewards. If a check item is wrong, say the line again from memory the next day.
 
-The method, and what this course will not do, are on the [How it works](method.html) page. The dictionaries behind Mexican usage are on [Sources](sources.html).
+The method, and what this course will not do, are on the [How it works](method.html) page. The path from beginner through expert is on the [Roadmap](roadmap.html). The dictionaries behind Mexican usage are on [Sources](sources.html).

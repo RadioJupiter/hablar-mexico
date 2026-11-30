@@ -1,8 +1,8 @@
 # Hablar México
 
-A beginner course in **spoken Mexican Spanish** for an adult English speaker. The aim is conversation you can use in Mexico: greetings, ordering food, asking prices, finding your way, meeting people, and being a guest. It is not a translation-drill app, and it is not a course in the Spanish of Spain.
+A beginner course in **spoken Mexican Spanish** for an adult English speaker. The aim is conversation you can use in Mexico: greetings, food, prices, finding your way, meeting people, the phone, talk at work, and a short story in the past. It is not a translation-drill app, and it is not a course in the Spanish of Spain.
 
-This repository is the first stretch of the beginner level: the method and Units 1–9. Later units are not in this tree yet.
+This repository holds the completed beginner arc: the method and Units 1–12. Intermediate, advanced, and expert stages are outlined on the roadmap page and are not in this tree yet.
 
 ## How to study
 

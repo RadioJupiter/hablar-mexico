@@ -1,6 +1,6 @@
 # Units
 
-Beginner start, in order. Do not skip ahead to a later situation until you can say the earlier lines out loud without reading them.
+The beginner arc, in order. Do not skip ahead to a later situation until you can say the earlier lines out loud without reading them.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Opening a conversation, tú and usted, and asking someone to repeat.</span></a>
@@ -12,6 +12,9 @@ Beginner start, in order. Do not skip ahead to a later situation until you can s
 <a href="units/u07.html"><strong>Unit 7 · The corner store and the pharmacy</strong><span>Asking whether they have it, paying by card or cash, and pharmacy questions.</span></a>
 <a href="units/u08.html"><strong>Unit 8 · Likes, plans, and the weather</strong><span>Me gusta and me gustan, voy a, and easy weather small talk.</span></a>
 <a href="units/u09.html"><strong>Unit 9 · When something goes wrong</strong><span>Not understanding, asking for help, lost things, and feeling unwell.</span></a>
+<a href="units/u10.html"><strong>Unit 10 · Phone and WhatsApp</strong><span>Answering with ¿Bueno?, calling, and confirming a plan by message.</span></a>
+<a href="units/u11.html"><strong>Unit 11 · Work and small talk at work</strong><span>What you do, hallway talk, and usted with a boss.</span></a>
+<a href="units/u12.html"><strong>Unit 12 · Telling a story in the past</strong><span>The two pasts, a short weekend story, and a clean close.</span></a>
 </div>
 
-Each unit links to its answer key and to a one-page [review sheet](printables/index.html).
+Each unit links to its answer key and to a one-page [review sheet](printables/index.html). What comes after this arc is on the [Roadmap](roadmap.html).
