@@ -16,13 +16,13 @@ Three situations that were still open after the first twelve units now have thei
 
 The intermediate stage is Units 16–24, and it is complete. It stays in conversation, but the stories get longer and the choices get finer. Units 16–18 are a longer look at the two pasts, travel, and the first conversational use of the subjunctive, for wants, hopes, and reactions, not as a chart. Units 19–24 finish the stage: more formal talk at work; doubt with *no creo que* and *a lo mejor*; the present perfect, used the way it is used in Mexico, including *hayas llegado*; giving an opinion and disagreeing cleanly; phone and video calls with a clinic or a company; and the softer side of everyday talk, including jokes and a recognition-only note on albures.
 
-When you can say the later intermediate role-plays out loud without reading them, you are ready for advanced work. That stage is not written yet.
+When you can say the later intermediate role-plays out loud without reading them, you are ready for the advanced units.
 
 ## Advanced
 
-Advanced work is for when a short story is easy and you want nuance: feelings, humor, news, longer arguments, and the difference between how you speak with friends and how you speak in a more careful setting. Regional variation within Mexico will be labeled as such, and still sourced, rather than treated as one national slang list.
+Advanced work is for when a short story is easy and you want nuance. The first six units are on the site. Unit 25 is feelings with more nuance: anger, worry, a hunch, and *ni modo*. Unit 26 is the difference between how you speak with friends and how you speak in a careful setting, including informal praise such as *está padre*, labeled informal. Unit 27 is talking about the news without turning a rumor into a fact. Unit 28 is a longer argument: conceding a point, adding a reason, and landing a decision. Unit 29 is variation within Mexico, labeled and sourced, rather than treated as one national slang list. Unit 30 is tone: the same story, told to a friend and then told carefully, with irony only if the tone is clear.
 
-Those units are not written yet.
+Later advanced work may still widen these situations. The expert stage is not written yet.
 
 ## Expert
 

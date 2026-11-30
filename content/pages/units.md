@@ -39,4 +39,15 @@ Work through the units in order. Do not skip ahead until you can say the earlier
 <a href="units/u24.html"><strong>Unit 24 · Soft nos, jokes, and what not to say</strong><span>Indirect declines, marking a joke, and stepping out of albures.</span></a>
 </div>
 
+## Advanced
+
+<div class="unit-cards">
+<a href="units/u25.html"><strong>Unit 25 · Feelings with more nuance</strong><span>Anger, a hunch, reluctance, and a warm ni modo.</span></a>
+<a href="units/u26.html"><strong>Unit 26 · With friends, and in a careful setting</strong><span>The same ask two ways, titles, and informal praise.</span></a>
+<a href="units/u27.html"><strong>Unit 27 · Talking about the news</strong><span>Marking a source, leaving room for doubt, and adjusting a plan.</span></a>
+<a href="units/u28.html"><strong>Unit 28 · A longer argument</strong><span>Conceding a point, adding a reason, and landing a decision.</span></a>
+<a href="units/u29.html"><strong>Unit 29 · Variation within Mexico</strong><span>Regional words, labeled and sourced, and how to ask.</span></a>
+<a href="units/u30.html"><strong>Unit 30 · Tone, irony, and telling it with feeling</strong><span>A mishap told to a friend, then told carefully.</span></a>
+</div>
+
 Each unit links to its answer key and to a one-page [review sheet](printables/index.html). The rest of the path is on the [Roadmap](roadmap.html).

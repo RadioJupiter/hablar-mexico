@@ -2,7 +2,7 @@
 
 A course in spoken Mexican Spanish, built for real conversation: the things you say at a taquería, in a market, on the street, and in someone's home. It is written for an adult who already reads English. You study by listening, repeating, and speaking, not by translating made-up sentences.
 
-The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–24 are the intermediate stage: longer past-tense stories, travel, wants and hopes, formal talk at work, doubt, the present perfect, opinions, service calls, and the softer side of everyday conversation.
+The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–24 are the intermediate stage. Units 25–30 begin the advanced stage: feelings with more nuance, the difference between friends and a careful setting, talking about the news, a longer argument, variation within Mexico, and tone.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Hola, tú and usted, ¿qué onda?, and ¿mande?</span></a>
@@ -39,6 +39,17 @@ The beginner arc is Units 1–12. Units 13–15 finish three situations the road
 <a href="units/u22.html"><strong>Unit 22 · Giving an opinion</strong><span>Me parece que, estoy de acuerdo, and yo lo veo diferente.</span></a>
 <a href="units/u23.html"><strong>Unit 23 · Calling a service, or joining a video call</strong><span>Le llamo para confirmar, no cuelgue, and a videollamada.</span></a>
 <a href="units/u24.html"><strong>Unit 24 · Soft nos, jokes, and what not to say</strong><span>A softened no, de relajo, and albures recognized only.</span></a>
+</div>
+
+## Advanced
+
+<div class="unit-cards">
+<a href="units/u25.html"><strong>Unit 25 · Feelings with more nuance</strong><span>Me da coraje, me late que, and ni modo.</span></a>
+<a href="units/u26.html"><strong>Unit 26 · With friends, and in a careful setting</strong><span>Está padre with friends; quisiera pedirle at work.</span></a>
+<a href="units/u27.html"><strong>Unit 27 · Talking about the news</strong><span>Vi en las noticias, ¿a poco?, and por si acaso.</span></a>
+<a href="units/u28.html"><strong>Unit 28 · A longer argument</strong><span>Te entiendo, pero…, aunque, and no es que no quiera.</span></a>
+<a href="units/u29.html"><strong>Unit 29 · Variation within Mexico</strong><span>Troca in the north, lonche, and guajolote, all labeled.</span></a>
+<a href="units/u30.html"><strong>Unit 30 · Tone, irony, and telling it with feeling</strong><span>The same story, told two ways.</span></a>
 </div>
 
 ## How to use a unit

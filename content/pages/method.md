@@ -26,4 +26,4 @@ It is not a sentence-translation drill, a streak, or a tree of unlocked skills. 
 
 ## Later work
 
-Units 1–12 are the beginner arc, Units 13–15 are the beginner-plus situations, and Units 16–24 are the intermediate stage. They are all on the site. The advanced and expert stages are planned on the [Roadmap](roadmap.html); those later units are not written yet.
+Units 1–12 are the beginner arc, Units 13–15 are the beginner-plus situations, Units 16–24 are the intermediate stage, and Units 25–30 are the first advanced lessons. They are all on the site. Later advanced work, and the expert stage, are planned on the [Roadmap](roadmap.html); those later units are not written yet.
