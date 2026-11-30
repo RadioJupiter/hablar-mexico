@@ -56,4 +56,15 @@ Work through the units in order. Do not skip ahead until you can say the earlier
 <a href="units/u36.html"><strong>Unit 36 · Reading a room</strong><span>Entering, noticing a shift, and stepping back.</span></a>
 </div>
 
+## Expert
+
+<div class="unit-cards">
+<a href="units/u37.html"><strong>Unit 37 · A story with full control of the past</strong><span>An earlier past, a past imagined line, and life experience.</span></a>
+<a href="units/u38.html"><strong>Unit 38 · When informal language is welcome</strong><span>Asking to use tú, shifting to usted, and repairing a slip.</span></a>
+<a href="units/u39.html"><strong>Unit 39 · A professional discussion, without English</strong><span>Restating, checking, and going around a missing word.</span></a>
+<a href="units/u40.html"><strong>Unit 40 · A personal discussion, without English</strong><span>A decision, a worry, and asking for a view, not a verdict.</span></a>
+<a href="units/u41.html"><strong>Unit 41 · Keeping up at natural speed</strong><span>A missed piece, a confirmation, and handing the floor back.</span></a>
+<a href="units/u42.html"><strong>Unit 42 · One conversation, two registers</strong><span>One plan, held first with friends and then with a formal guest.</span></a>
+</div>
+
 Each unit links to its answer key and to a one-page [review sheet](printables/index.html). The rest of the path is on the [Roadmap](roadmap.html).

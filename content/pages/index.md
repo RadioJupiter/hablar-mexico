@@ -2,7 +2,7 @@
 
 A course in spoken Mexican Spanish, built for real conversation: the things you say at a taquería, in a market, on the street, and in someone's home. It is written for an adult who already reads English. You study by listening, repeating, and speaking, not by translating made-up sentences.
 
-The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–24 are the intermediate stage. Units 25–36 are the advanced stage: feelings, register, news, a longer argument, variation within Mexico, tone, negotiating, a story told with humor, hypotheticals, formal meetings, apologies, and reading a room.
+The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–24 are the intermediate stage. Units 25–36 are the advanced stage: feelings, register, news, a longer argument, variation within Mexico, tone, negotiating, a story told with humor, hypotheticals, formal meetings, apologies, and reading a room. Units 37–42 start the expert stage: a longer story with full control of the past, when informal language is welcome, a professional discussion and a personal one without English, keeping up at natural speed, and one conversation that changes register. More expert work may follow; that stage is not marked complete.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Hola, tú and usted, ¿qué onda?, and ¿mande?</span></a>
@@ -56,6 +56,17 @@ The beginner arc is Units 1–12. Units 13–15 finish three situations the road
 <a href="units/u34.html"><strong>Unit 34 · Formal presentations and meetings</strong><span>El punto principal, les propongo que, and ¿alguna pregunta?</span></a>
 <a href="units/u35.html"><strong>Unit 35 · Conflict and apologies</strong><span>Fue un malentendido, disculpe, and ya quedó.</span></a>
 <a href="units/u36.html"><strong>Unit 36 · Reading a room</strong><span>No quiero interrumpir, se hizo un silencio, and changing course.</span></a>
+</div>
+
+## Expert
+
+<div class="unit-cards">
+<a href="units/u37.html"><strong>Unit 37 · A story with full control of the past</strong><span>Ya se había ido, si hubiera llegado, and nunca he ido.</span></a>
+<a href="units/u38.html"><strong>Unit 38 · When informal language is welcome</strong><span>¿Te puedo tutear?, mejor le hablamos de usted, and a short repair.</span></a>
+<a href="units/u39.html"><strong>Unit 39 · A professional discussion, without English</strong><span>O sea, a ver si entendí, and no me sale la palabra.</span></a>
+<a href="units/u40.html"><strong>Unit 40 · A personal discussion, without English</strong><span>Ando con una duda, si fueras yo, and todavía no decido.</span></a>
+<a href="units/u41.html"><strong>Unit 41 · Keeping up at natural speed</strong><span>¿Puedes repetir lo último?, a ver si entendí, and ¿en qué nos quedamos?</span></a>
+<a href="units/u42.html"><strong>Unit 42 · One conversation, two registers</strong><span>The same plan, first with friends, then in usted.</span></a>
 </div>
 
 ## How to use a unit

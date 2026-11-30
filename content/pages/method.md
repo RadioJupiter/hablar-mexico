@@ -26,4 +26,4 @@ It is not a sentence-translation drill, a streak, or a tree of unlocked skills. 
 
 ## Later work
 
-Units 1–12 are the beginner arc, Units 13–15 are the beginner-plus situations, Units 16–24 are the intermediate stage, and Units 25–36 are the advanced stage. They are all on the site. The expert stage is planned on the [Roadmap](roadmap.html); those units are not written yet.
+Units 1–12 are the beginner arc, Units 13–15 are the beginner-plus situations, Units 16–24 are the intermediate stage, and Units 25–36 are the advanced stage. Units 37–42 start the expert stage: a longer story with full control of the past, when informal language is welcome, discussions that stay in Spanish, keeping up at natural speed, and one conversation that changes register. They are all on the site. More expert work may follow; that stage is not marked complete. The path is on the [Roadmap](roadmap.html).

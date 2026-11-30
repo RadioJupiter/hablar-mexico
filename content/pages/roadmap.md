@@ -1,6 +1,6 @@
 # Roadmap
 
-This page is the path the course is built to follow. Units that are already on the site are named. Later stages are planned; they are not in the tree yet.
+This page is the path the course is built to follow. Units that are already on the site are named. Further expert work may follow; it is not in the tree yet.
 
 ## Beginner
 
@@ -24,12 +24,12 @@ The advanced stage is Units 25–36, and it is complete. It is for when a short 
 
 Units 31–36 finish the stage: negotiating and persuading; telling a story with humor, including the informal surprise *¡no manches!*, practiced lightly and labeled friends-only; imagined conditions with *si tuviera* and the conditional; formal presentations and meetings; conflict and apologies; and reading a room in a group conversation.
 
-When you can say the later advanced role-plays out loud without reading them, you are ready for expert work. That stage is not written yet.
+When you can say the later advanced role-plays out loud without reading them, you are ready for the first expert units.
 
 ## Expert
 
-Expert work is fluent, adult conversation at natural speed: telling a story with full control of tense and aspect, judging when informal language is welcome and when it is not, and holding a professional or personal discussion without falling back into English. The course will not call a unit “expert” until the earlier stages exist and the materials actually reach that level.
+Expert work is fluent, adult conversation at natural speed: telling a story with full control of tense and aspect, judging when informal language is welcome and when it is not, and holding a professional or personal discussion without falling back into English. The earlier stages are complete, and Units 37–42 are written at that level. The expert stage as a whole is not marked complete; more expert work may follow.
 
-That stage is not written yet.
+Units 37–42 are the first expert block. Unit 37 is a longer story with full control of the past: the imperfect, the preterite, the present perfect as it is used in Mexico, what had already happened (*ya se había ido*), and what you would have done (*si hubiera llegado, habríamos alcanzado*). Unit 38 is the judgment, in the same conversation, of when informal language is welcome and when it is not, including *¿te puedo tutear?* and a short repair. Units 39 and 40 are a professional discussion and a personal one, each held without falling back into English, with tools for restating, checking, and going around a missing word. Unit 41 is keeping up at natural speed: a missed piece, a confirmation, and handing the floor back. Unit 42 puts those together: one invented plan, first among friends and then with a formal guest.
 
 Work through the units that are here, in order. The [Units](units.html) page lists what you can study today.
