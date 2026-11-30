@@ -1,6 +1,6 @@
 # Units
 
-The beginner arc, in order. Do not skip ahead to a later situation until you can say the earlier lines out loud without reading them.
+Work through the units in order. Do not skip ahead until you can say the earlier lines out loud without reading them.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Opening a conversation, tú and usted, and asking someone to repeat.</span></a>
@@ -17,4 +17,20 @@ The beginner arc, in order. Do not skip ahead to a later situation until you can
 <a href="units/u12.html"><strong>Unit 12 · Telling a story in the past</strong><span>The two pasts, a short weekend story, and a clean close.</span></a>
 </div>
 
-Each unit links to its answer key and to a one-page [review sheet](printables/index.html). What comes after this arc is on the [Roadmap](roadmap.html).
+## Beginner plus
+
+<div class="unit-cards">
+<a href="units/u13.html"><strong>Unit 13 · At the doctor's, then the pharmacy</strong><span>Making a cita, describing symptoms, and filling a prescription.</span></a>
+<a href="units/u14.html"><strong>Unit 14 · Family life at home</strong><span>Rooms, chores, and everyday talk around the table.</span></a>
+<a href="units/u15.html"><strong>Unit 15 · When a bill or an order is wrong</strong><span>Polite complaints and asking for a fix.</span></a>
+</div>
+
+## Intermediate
+
+<div class="unit-cards">
+<a href="units/u16.html"><strong>Unit 16 · The two pasts in more depth</strong><span>What you used to do, what happened once, and what was already going on.</span></a>
+<a href="units/u17.html"><strong>Unit 17 · Travel: rooms, tickets, and delays</strong><span>Checking in, buying a boleto, and asking about a delay.</span></a>
+<a href="units/u18.html"><strong>Unit 18 · Wants, hopes, and reactions</strong><span>The first conversational uses of the subjunctive.</span></a>
+</div>
+
+Each unit links to its answer key and to a one-page [review sheet](printables/index.html). The rest of the path is on the [Roadmap](roadmap.html).

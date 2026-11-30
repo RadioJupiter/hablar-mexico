@@ -2,7 +2,7 @@
 
 A course in spoken Mexican Spanish, built for real conversation: the things you say at a taquería, in a market, on the street, and in someone's home. It is written for an adult who already reads English. You study by listening, repeating, and speaking, not by translating made-up sentences.
 
-The beginner arc is complete: twelve units, in order. Each one is a situation you will actually meet in Mexico. After Unit 12 you can tell a short story about what you did.
+The beginner arc is Units 1–12. Units 13–15 finish three situations the roadmap had left open: a fuller doctor visit, life at home, and a polite complaint. Units 16–18 begin the intermediate stage: a longer past-tense story, travel, and the first uses of the subjunctive in wants, hopes, and reactions.
 
 <div class="unit-cards">
 <a href="units/u01.html"><strong>Unit 1 · Greetings and small talk</strong><span>Hola, tú and usted, ¿qué onda?, and ¿mande?</span></a>
@@ -17,6 +17,22 @@ The beginner arc is complete: twelve units, in order. Each one is a situation yo
 <a href="units/u10.html"><strong>Unit 10 · Phone and WhatsApp</strong><span>¿Bueno?, te llamo, and sending a location.</span></a>
 <a href="units/u11.html"><strong>Unit 11 · Work and small talk at work</strong><span>What you do, ¿ya comiste?, and a word with the boss.</span></a>
 <a href="units/u12.html"><strong>Unit 12 · Telling a story in the past</strong><span>What you did, what it was like, and luego luego.</span></a>
+</div>
+
+## Beginner plus
+
+<div class="unit-cards">
+<a href="units/u13.html"><strong>Unit 13 · At the doctor's, then the pharmacy</strong><span>A cita, symptoms, gripa, and filling a receta.</span></a>
+<a href="units/u14.html"><strong>Unit 14 · Family life at home</strong><span>Recámara, lavar los trastes, and whose turn it is.</span></a>
+<a href="units/u15.html"><strong>Unit 15 · When a bill or an order is wrong</strong><span>A wrong plate, a checked bill, and a room that does not work.</span></a>
+</div>
+
+## Intermediate
+
+<div class="unit-cards">
+<a href="units/u16.html"><strong>Unit 16 · The two pasts in more depth</strong><span>Habits, one day, and what was going on when something happened.</span></a>
+<a href="units/u17.html"><strong>Unit 17 · Travel: rooms, tickets, and delays</strong><span>A cuarto, a boleto, and a camión that is running late.</span></a>
+<a href="units/u18.html"><strong>Unit 18 · Wants, hopes, and reactions</strong><span>Quiero que vengas, espero que estés bien, and ojalá que no llueva.</span></a>
 </div>
 
 ## How to use a unit

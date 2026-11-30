@@ -11,10 +11,15 @@ Expressions taught as Mexican usage were checked against the sources below. If a
 - Real Academia Española, [*Diccionario de la lengua española*](https://dle.rae.es/bueno), entry *bueno*: interjection, marked Mexico, used to answer the telephone.
 - Academia Mexicana de la Lengua, consultation on *luego luego*, which it glosses as “immediately” or “right away.”
 
+- El Colegio de México, [*Diccionario del español de México*](https://dem.colmex.mx/) (DEM), entry *consultorio*: a doctor's office. Entry *recámara*: in Mexican use, a bedroom. Entry *fregadero*: the example “lavar los trastes en el fregadero” records *lavar los trastes* as washing the dishes. Entry *trapear*: to mop a floor.
+- Asociación de Academias de la Lengua Española, [*Diccionario de americanismos*](https://www.asale.org/damer/) (DAMER), entry *recámara* (Mexico: a bedroom, *dormitorio*). Entry *traste* (Mexico: a household utensil). Entry *trapear* (Mexico: to mop the floor, *fregar el suelo*).
+- Real Academia Española, [*Diccionario de la lengua española*](https://dle.rae.es/gripa), entry *gripa*: used in Colombia and Mexico for a flu or cold (the same sense as *gripe*). Entry *trapear*: first sense is to mop a floor; other senses, including a Mexican use meaning to scold, are not taught in this course.
+- Academia Mexicana de la Lengua, consultation on *gripa* and *gripe*: both are correct in Mexican Spanish; *gripa* is the majority form in Mexico, and is the form this course practices.
+
 ## Other notes used with care
 
 - Academia Mexicana de la Lengua, consultation on *¿qué onda?*, and Concepción Company's remarks on *¿mande?* as Mexican courtesy (discussed in AML and in reporting that quotes her). These are background, not the sole warrant for teaching the phrases.
-- Prices, street names, taco orders, phone numbers, job titles, and weekend outings in the units are invented practice material. They are not current market prices, real businesses, real numbers, or real appointments.
+- Prices, street names, taco orders, phone numbers, job titles, weekend outings, appointment times, hotel rooms, ticket prices, bus or flight times, and childhood or travel stories in the units are invented practice material. They are not current market prices, real businesses, real numbers, real appointments, or real travel schedules.
 
 ## Method
 
