@@ -1,8 +1,8 @@
 # Hablar México
 
-A course in **spoken Mexican Spanish** for an adult English speaker. The aim is conversation you can use in Mexico, from first greetings through intermediate work, a complete advanced stage, and the first expert units: a longer story with full control of the past, when informal language is welcome, a professional or personal discussion without English, keeping up at natural speed, and one conversation that changes register. It is not a translation-drill app, and it is not a course in the Spanish of Spain.
+A course in **spoken Mexican Spanish** for an adult English speaker. The aim is conversation you can use in Mexico, from first greetings through intermediate work, a complete advanced stage, and a complete expert stage: a longer story with full control of the past, register, discussions that stay in Spanish, humor and wordplay recognized but not produced, regional variation, news listening, sourced idioms, official errands, and a capstone. It is not a translation-drill app, and it is not a course in the Spanish of Spain.
 
-This repository holds the completed beginner arc (Units 1–12), three beginner-plus units (13–15), the completed intermediate stage (Units 16–24), the completed advanced stage (Units 25–36), and the first expert block (Units 37–42). The expert stage as a whole is not marked complete; more expert work may follow.
+This repository holds the completed beginner arc (Units 1–12), three beginner-plus units (13–15), the completed intermediate stage (Units 16–24), the completed advanced stage (Units 25–36), and the completed expert stage (Units 37–48).
 
 ## How to study
 

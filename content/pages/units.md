@@ -65,6 +65,12 @@ Work through the units in order. Do not skip ahead until you can say the earlier
 <a href="units/u40.html"><strong>Unit 40 · A personal discussion, without English</strong><span>A decision, a worry, and asking for a view, not a verdict.</span></a>
 <a href="units/u41.html"><strong>Unit 41 · Keeping up at natural speed</strong><span>A missed piece, a confirmation, and handing the floor back.</span></a>
 <a href="units/u42.html"><strong>Unit 42 · One conversation, two registers</strong><span>One plan, held first with friends and then with a formal guest.</span></a>
+<a href="units/u43.html"><strong>Unit 43 · Humor and wordplay, recognized, not produced</strong><span>A missed joke, a second meaning, and stepping out cleanly.</span></a>
+<a href="units/u44.html"><strong>Unit 44 · Regional variation, farther afield</strong><span>A northern verb, vos in the south recognized only, and how to ask.</span></a>
+<a href="units/u45.html"><strong>Unit 45 · Listening to the news</strong><span>A denser report, a figure you may miss, and what is not yet a fact.</span></a>
+<a href="units/u46.html"><strong>Unit 46 · Everyday idioms, used with care</strong><span>A short sourced set, and the plain sentence in a careful setting.</span></a>
+<a href="units/u47.html"><strong>Unit 47 · On the phone, and at a public office</strong><span>A window, a missing copy, and a call to reschedule.</span></a>
+<a href="units/u48.html"><strong>Unit 48 · Expert capstone</strong><span>The whole expert stage, in one invented morning.</span></a>
 </div>
 
 Each unit links to its answer key and to a one-page [review sheet](printables/index.html). The rest of the path is on the [Roadmap](roadmap.html).
